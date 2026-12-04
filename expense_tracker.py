@@ -45,8 +45,9 @@ def main():
         print("1. Ajouter une depense")
         print("2. Afficher les depenses")
         print("3. Afficher le total")
-        print("4. delete expense")
-        print("5. Quitter")
+        print("4. afficher moyenne")
+        print("5. delete expense")
+        print("6. Quitter")
         choice = input("Votre choix : ")
         if choice == "1":
             add_expense()
@@ -56,8 +57,9 @@ def main():
             show_total()
         elif choice == "4":
             show_average()
+        elif choice =="5":
             delete_expense()
-        elif choice == "5":
+        elif choice == "6":
             print("Au revoir !")
         
             break
